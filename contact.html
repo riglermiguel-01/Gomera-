@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contacta con Gomera Neumáticos para resolver dudas sobre neumáticos, montaje, revisión y reparación.">
+  <meta name="theme-color" content="#14251f">
+  <title>Contacto | Gomera Neumáticos</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Gomera Neumáticos, inicio"><span class="brand-mark" aria-hidden="true">G</span><span>Gomera <strong>Neumáticos</strong></span></a>
+      <nav class="site-nav" aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="about.html">Nosotros</a><a href="catalog.html">Catálogo</a><a href="contact.html" aria-current="page">Contacto</a></nav>
+      <a class="header-cta" href="#contact-form">Escríbenos <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="page-hero contact-hero">
+      <div class="container page-hero-inner"><p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Estamos para ayudarte</p><h1>¿En qué podemos<br><span>echarte una mano?</span></h1><p>Cuéntanos qué necesitas y te orientamos para encontrar el siguiente paso.</p></div>
+    </section>
+    <section class="section-pad contact-section">
+      <div class="container contact-grid">
+        <div class="contact-details">
+          <p class="eyebrow">Contacto</p><h2>Hablemos de<br><span>tu vehículo.</span></h2>
+          <p>Para consultar una medida, preguntar por un servicio o pedir orientación, puedes escribirnos usando el formulario.</p>
+          <div class="contact-detail"><span class="detail-icon" aria-hidden="true">⌖</span><div><h3>Zona de atención</h3><p>La Gomera, Canarias</p></div></div>
+          <div class="contact-detail"><span class="detail-icon" aria-hidden="true">◷</span><div><h3>Horario</h3><p>Consulta disponibilidad al contactarnos.</p></div></div>
+          <p class="contact-small">Los datos comerciales y horarios deben confirmarse con el taller antes de publicar el sitio.</p>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <p class="form-intro">Déjanos tus datos y tu consulta.</p>
+          <div class="form-row">
+            <div class="form-field"><label for="nombre">Nombre <span aria-hidden="true">*</span></label><input id="nombre" name="nombre" type="text" autocomplete="name" minlength="2" maxlength="80" required placeholder="Tu nombre"><span class="field-hint">Obligatorio, al menos 2 caracteres.</span></div>
+            <div class="form-field"><label for="email">Correo electrónico <span aria-hidden="true">*</span></label><input id="email" name="email" type="email" autocomplete="email" maxlength="120" required placeholder="tu@correo.com"><span class="field-hint">Obligatorio, con formato de correo válido.</span></div>
+          </div>
+          <div class="form-field"><label for="vehiculo">Vehículo (opcional)</label><input id="vehiculo" name="vehiculo" type="text" autocomplete="off" maxlength="100" placeholder="Ej.: turismo, marca y modelo"></div>
+          <div class="form-field"><label for="motivo">¿En qué podemos ayudarte? <span aria-hidden="true">*</span></label><select id="motivo" name="motivo" required><option value="" selected disabled>Elige una opción</option><option value="neumaticos">Consulta sobre neumáticos</option><option value="montaje">Montaje o equilibrado</option><option value="revision">Revisión o reparación</option><option value="otro">Otra consulta</option></select></div>
+          <div class="form-field"><label for="mensaje">Mensaje <span aria-hidden="true">*</span></label><textarea id="mensaje" name="mensaje" rows="5" minlength="10" maxlength="1000" required placeholder="Escribe aquí tu consulta (mínimo 10 caracteres)"></textarea></div>
+          <div class="form-consent"><input id="consentimiento" name="consentimiento" type="checkbox" required><label for="consentimiento">He leído el aviso: este formulario es una demostración y no envía ni almacena mis datos. <span aria-hidden="true">*</span></label></div>
+          <button class="button button-primary form-submit" type="submit">Validar consulta <span aria-hidden="true">→</span></button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite">Todos los campos marcados con * son obligatorios. Este formulario no envía datos.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-main"><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true">G</span><span>Gomera <strong>Neumáticos</strong></span></a><p>Un buen camino empieza<br>con una buena elección.</p><nav class="footer-links" aria-label="Navegación del pie de página"><a href="about.html">Nosotros</a><a href="catalog.html">Catálogo</a><a href="contact.html" aria-current="page">Contacto</a></nav></div><div class="container footer-bottom"><span>© <span data-year>2026</span> Gomera Neumáticos</span><span>Con cuidado, desde La Gomera.</span></div></footer>
+</body>
+</html>

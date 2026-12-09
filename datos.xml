@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="catalogo.xsl"?>
+<catalogo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="catalogo.xsd" moneda="EUR">
+  <producto id="brisa-touring">
+    <marca>Atlantic</marca><nombre>Brisa Touring</nombre><categoria>Turismo</categoria><temporada>Verano</temporada>
+    <medida>205/55 R16</medida><indice>91V</indice><precio>79</precio>
+    <descripcion>Conducción equilibrada para tus desplazamientos diarios.</descripcion>
+  </producto>
+  <producto id="isla-cross">
+    <marca>Atlantic</marca><nombre>Isla Cross</nombre><categoria>SUV</categoria><temporada>Todo el año</temporada>
+    <medida>215/65 R16</medida><indice>102H</indice><precio>108</precio>
+    <descripcion>Versatilidad y agarre para variar de ruta con confianza.</descripcion>
+  </producto>
+  <producto id="confort-4">
+    <marca>Atlantic</marca><nombre>Confort 4</nombre><categoria>Turismo</categoria><temporada>Verano</temporada>
+    <medida>195/65 R15</medida><indice>91H</indice><precio>68</precio>
+    <descripcion>Una opción cómoda y práctica para el día a día.</descripcion>
+  </producto>
+  <producto id="ruta-van">
+    <marca>Atlantic</marca><nombre>Ruta Van</nombre><categoria>Furgoneta</categoria><temporada>Carga</temporada>
+    <medida>215/65 R16C</medida><indice>109T</indice><precio>96</precio>
+    <descripcion>Diseñado para el uso comercial y las jornadas de trabajo.</descripcion>
+  </producto>
+  <producto id="cumbre-suv">
+    <marca>Atlantic</marca><nombre>Cumbre SUV</nombre><categoria>SUV</categoria><temporada>Verano</temporada>
+    <medida>225/60 R17</medida><indice>99V</indice><precio>119</precio>
+    <descripcion>Estabilidad y respuesta para tus trayectos habituales.</descripcion>
+  </producto>
+  <producto id="sendero-4s">
+    <marca>Atlantic</marca><nombre>Sendero 4S</nombre><categoria>Turismo</categoria><temporada>Todo el año</temporada>
+    <medida>205/60 R16</medida><indice>96V</indice><precio>92</precio>
+    <descripcion>Versatilidad para recorrer la isla durante todo el año.</descripcion>
+  </producto>
+  <producto id="norte-grip">
+    <marca>Atlantic</marca><nombre>Norte Grip</nombre><categoria>Turismo</categoria><temporada>Todo el año</temporada>
+    <medida>185/65 R15</medida><indice>88H</indice><precio>74</precio>
+    <descripcion>Buen equilibrio para el coche compacto y la conducción habitual.</descripcion>
+  </producto>
+  <producto id="valle-cargo">
+    <marca>Atlantic</marca><nombre>Valle Cargo</nombre><categoria>Furgoneta</categoria><temporada>Carga</temporada>
+    <medida>205/65 R16C</medida><indice>107T</indice><precio>89</precio>
+    <descripcion>Una alternativa práctica para furgonetas de trabajo.</descripcion>
+  </producto>
+</catalogo>
